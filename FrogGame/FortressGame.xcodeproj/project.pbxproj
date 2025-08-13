@@ -1,0 +1,487 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C7021F062DF19CC6002DB4A3 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7021F052DF19CC6002DB4A3 /* Constants.swift */; };
+		C70AF83B2E0A97A900287857 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C70AF83A2E0A97A900287857 /* GameView.swift */; };
+		C70AF83D2E0A9F3100287857 /* GameStage.swift in Sources */ = {isa = PBXBuildFile; fileRef = C70AF83C2E0A9F3100287857 /* GameStage.swift */; };
+		C70AF8412E0AADBA00287857 /* Frog.swift in Sources */ = {isa = PBXBuildFile; fileRef = C70AF8402E0AADBA00287857 /* Frog.swift */; };
+		C70AF8432E0BA9FD00287857 /* Snake.swift in Sources */ = {isa = PBXBuildFile; fileRef = C70AF8422E0BA9FD00287857 /* Snake.swift */; };
+		C70AF8452E0BAF4900287857 /* GameObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = C70AF8442E0BAF4900287857 /* GameObject.swift */; };
+		C70AF8472E0BBF9900287857 /* GameCollidableObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = C70AF8462E0BBF9900287857 /* GameCollidableObject.swift */; };
+		C729E5902E0BFFF3002C14E8 /* Terrain.swift in Sources */ = {isa = PBXBuildFile; fileRef = C729E58F2E0BFFF3002C14E8 /* Terrain.swift */; };
+		C75132DA2DD1B46000A9EAED /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C75132D92DD1B46000A9EAED /* AppDelegate.swift */; };
+		C75132DC2DD1B46000A9EAED /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C75132DB2DD1B46000A9EAED /* SceneDelegate.swift */; };
+		C75132E32DD1B46200A9EAED /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C75132E22DD1B46200A9EAED /* Assets.xcassets */; };
+		C75132E62DD1B46200A9EAED /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C75132E42DD1B46200A9EAED /* LaunchScreen.storyboard */; };
+		C75132F82DD1BA9600A9EAED /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C75132F72DD1BA9600A9EAED /* GameViewController.swift */; };
+		C75132FB2DD1DBC000A9EAED /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = C75132FA2DD1DBC000A9EAED /* SnapKit */; };
+		C7CCA4A02E0CDE8600053007 /* River.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7CCA49F2E0CDE8600053007 /* River.swift */; };
+		C7CCA4A22E0CE5B400053007 /* Land.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7CCA4A12E0CE5B400053007 /* Land.swift */; };
+		C7CCA4A42E0D094400053007 /* Log.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7CCA4A32E0D094400053007 /* Log.swift */; };
+		C7CCA4A62E0D095500053007 /* Crocodile.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7CCA4A52E0D095500053007 /* Crocodile.swift */; };
+		C7CCA4AA2E0D25A400053007 /* DirectionType.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7CCA4A92E0D25A400053007 /* DirectionType.swift */; };
+		D24556A42E0EC2A500409BD7 /* TargetZone.swift in Sources */ = {isa = PBXBuildFile; fileRef = D24556A32E0EC2A500409BD7 /* TargetZone.swift */; };
+		D24556A82E10E51C00409BD7 /* GameMovableObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = D24556A72E10E51C00409BD7 /* GameMovableObject.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		C7021F052DF19CC6002DB4A3 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		C70AF83A2E0A97A900287857 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		C70AF83C2E0A9F3100287857 /* GameStage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStage.swift; sourceTree = "<group>"; };
+		C70AF8402E0AADBA00287857 /* Frog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Frog.swift; sourceTree = "<group>"; };
+		C70AF8422E0BA9FD00287857 /* Snake.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Snake.swift; sourceTree = "<group>"; };
+		C70AF8442E0BAF4900287857 /* GameObject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameObject.swift; sourceTree = "<group>"; };
+		C70AF8462E0BBF9900287857 /* GameCollidableObject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCollidableObject.swift; sourceTree = "<group>"; };
+		C729E58F2E0BFFF3002C14E8 /* Terrain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Terrain.swift; sourceTree = "<group>"; };
+		C75132D62DD1B46000A9EAED /* FortressGame.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FortressGame.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C75132D92DD1B46000A9EAED /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C75132DB2DD1B46000A9EAED /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		C75132E22DD1B46200A9EAED /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C75132E52DD1B46200A9EAED /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C75132E72DD1B46200A9EAED /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C75132F72DD1BA9600A9EAED /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		C7CCA49F2E0CDE8600053007 /* River.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = River.swift; sourceTree = "<group>"; };
+		C7CCA4A12E0CE5B400053007 /* Land.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Land.swift; sourceTree = "<group>"; };
+		C7CCA4A32E0D094400053007 /* Log.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Log.swift; sourceTree = "<group>"; };
+		C7CCA4A52E0D095500053007 /* Crocodile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Crocodile.swift; sourceTree = "<group>"; };
+		C7CCA4A92E0D25A400053007 /* DirectionType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectionType.swift; sourceTree = "<group>"; };
+		D24556A32E0EC2A500409BD7 /* TargetZone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TargetZone.swift; sourceTree = "<group>"; };
+		D24556A72E10E51C00409BD7 /* GameMovableObject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameMovableObject.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C75132D32DD1B46000A9EAED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C75132FB2DD1DBC000A9EAED /* SnapKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C7021F042DF19CBB002DB4A3 /* Util */ = {
+			isa = PBXGroup;
+			children = (
+				C7021F052DF19CC6002DB4A3 /* Constants.swift */,
+			);
+			path = Util;
+			sourceTree = "<group>";
+		};
+		C75132CD2DD1B46000A9EAED = {
+			isa = PBXGroup;
+			children = (
+				C75132D82DD1B46000A9EAED /* FortressGame */,
+				C75132D72DD1B46000A9EAED /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C75132D72DD1B46000A9EAED /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C75132D62DD1B46000A9EAED /* FortressGame.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C75132D82DD1B46000A9EAED /* FortressGame */ = {
+			isa = PBXGroup;
+			children = (
+				C7B4FF362E165FAD00EDD7BE /* GameType */,
+				C758AFF32E1391D20019EF25 /* Interface */,
+				D24556A22E0E446200409BD7 /* Model */,
+				D2E1D6492DD23209008E3EE0 /* View */,
+				C7021F042DF19CBB002DB4A3 /* Util */,
+				D2E1D64A2DD23213008E3EE0 /* ViewController */,
+				C75132D92DD1B46000A9EAED /* AppDelegate.swift */,
+				C75132E22DD1B46200A9EAED /* Assets.xcassets */,
+				C75132E42DD1B46200A9EAED /* LaunchScreen.storyboard */,
+				C75132E72DD1B46200A9EAED /* Info.plist */,
+			);
+			path = FortressGame;
+			sourceTree = "<group>";
+		};
+		C758AFF32E1391D20019EF25 /* Interface */ = {
+			isa = PBXGroup;
+			children = (
+				C70AF8462E0BBF9900287857 /* GameCollidableObject.swift */,
+				C70AF8442E0BAF4900287857 /* GameObject.swift */,
+				D24556A72E10E51C00409BD7 /* GameMovableObject.swift */,
+				C729E58F2E0BFFF3002C14E8 /* Terrain.swift */,
+			);
+			path = Interface;
+			sourceTree = "<group>";
+		};
+		C7B4FF362E165FAD00EDD7BE /* GameType */ = {
+			isa = PBXGroup;
+			children = (
+				C7CCA4A92E0D25A400053007 /* DirectionType.swift */,
+			);
+			path = GameType;
+			sourceTree = "<group>";
+		};
+		D24556A22E0E446200409BD7 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				C70AF83C2E0A9F3100287857 /* GameStage.swift */,
+				C70AF8402E0AADBA00287857 /* Frog.swift */,
+				C70AF8422E0BA9FD00287857 /* Snake.swift */,
+				C7CCA49F2E0CDE8600053007 /* River.swift */,
+				C7CCA4A12E0CE5B400053007 /* Land.swift */,
+				C7CCA4A32E0D094400053007 /* Log.swift */,
+				D24556A32E0EC2A500409BD7 /* TargetZone.swift */,
+				C7CCA4A52E0D095500053007 /* Crocodile.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		D2E1D6492DD23209008E3EE0 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				C70AF83A2E0A97A900287857 /* GameView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		D2E1D64A2DD23213008E3EE0 /* ViewController */ = {
+			isa = PBXGroup;
+			children = (
+				C75132F72DD1BA9600A9EAED /* GameViewController.swift */,
+				C75132DB2DD1B46000A9EAED /* SceneDelegate.swift */,
+			);
+			path = ViewController;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C75132D52DD1B46000A9EAED /* FortressGame */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C75132EA2DD1B46200A9EAED /* Build configuration list for PBXNativeTarget "FortressGame" */;
+			buildPhases = (
+				C75132D22DD1B46000A9EAED /* Sources */,
+				C75132D32DD1B46000A9EAED /* Frameworks */,
+				C75132D42DD1B46000A9EAED /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FortressGame;
+			packageProductDependencies = (
+				C75132FA2DD1DBC000A9EAED /* SnapKit */,
+			);
+			productName = FortressGame;
+			productReference = C75132D62DD1B46000A9EAED /* FortressGame.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C75132CE2DD1B46000A9EAED /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					C75132D52DD1B46000A9EAED = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = C75132D12DD1B46000A9EAED /* Build configuration list for PBXProject "FortressGame" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C75132CD2DD1B46000A9EAED;
+			packageReferences = (
+				C75132F92DD1DBC000A9EAED /* XCRemoteSwiftPackageReference "SnapKit" */,
+			);
+			productRefGroup = C75132D72DD1B46000A9EAED /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C75132D52DD1B46000A9EAED /* FortressGame */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C75132D42DD1B46000A9EAED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C75132E62DD1B46200A9EAED /* LaunchScreen.storyboard in Resources */,
+				C75132E32DD1B46200A9EAED /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C75132D22DD1B46000A9EAED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C70AF83D2E0A9F3100287857 /* GameStage.swift in Sources */,
+				C729E5902E0BFFF3002C14E8 /* Terrain.swift in Sources */,
+				C7CCA4A42E0D094400053007 /* Log.swift in Sources */,
+				C7CCA4A22E0CE5B400053007 /* Land.swift in Sources */,
+				D24556A42E0EC2A500409BD7 /* TargetZone.swift in Sources */,
+				D24556A82E10E51C00409BD7 /* GameMovableObject.swift in Sources */,
+				C75132F82DD1BA9600A9EAED /* GameViewController.swift in Sources */,
+				C70AF8472E0BBF9900287857 /* GameCollidableObject.swift in Sources */,
+				C70AF8412E0AADBA00287857 /* Frog.swift in Sources */,
+				C70AF8452E0BAF4900287857 /* GameObject.swift in Sources */,
+				C75132DA2DD1B46000A9EAED /* AppDelegate.swift in Sources */,
+				C75132DC2DD1B46000A9EAED /* SceneDelegate.swift in Sources */,
+				C7021F062DF19CC6002DB4A3 /* Constants.swift in Sources */,
+				C70AF83B2E0A97A900287857 /* GameView.swift in Sources */,
+				C7CCA4A02E0CDE8600053007 /* River.swift in Sources */,
+				C7CCA4A62E0D095500053007 /* Crocodile.swift in Sources */,
+				C70AF8432E0BA9FD00287857 /* Snake.swift in Sources */,
+				C7CCA4AA2E0D25A400053007 /* DirectionType.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		C75132E42DD1B46200A9EAED /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C75132E52DD1B46200A9EAED /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C75132E82DD1B46200A9EAED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C75132E92DD1B46200A9EAED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C75132EB2DD1B46200A9EAED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FortressGame/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Ian.FortressGame;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C75132EC2DD1B46200A9EAED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FortressGame/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Ian.FortressGame;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C75132D12DD1B46000A9EAED /* Build configuration list for PBXProject "FortressGame" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C75132E82DD1B46200A9EAED /* Debug */,
+				C75132E92DD1B46200A9EAED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C75132EA2DD1B46200A9EAED /* Build configuration list for PBXNativeTarget "FortressGame" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C75132EB2DD1B46200A9EAED /* Debug */,
+				C75132EC2DD1B46200A9EAED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C75132F92DD1DBC000A9EAED /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C75132FA2DD1DBC000A9EAED /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C75132F92DD1DBC000A9EAED /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = C75132CE2DD1B46000A9EAED /* Project object */;
+}
